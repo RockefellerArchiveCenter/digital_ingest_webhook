@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.7](https://github.com/RockefellerArchiveCenter/digital_ingest_webhook/compare/v1.0.6...v1.0.7) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([ec8cf9b](https://github.com/RockefellerArchiveCenter/digital_ingest_webhook/commit/ec8cf9bdda1563f01d4ac00962e26dcb32bc4cff))
+* **deps:** Scheduled dependency updates ([ec8cf9b](https://github.com/RockefellerArchiveCenter/digital_ingest_webhook/commit/ec8cf9bdda1563f01d4ac00962e26dcb32bc4cff))
+* **deps:** Scheduled dependency updates ([63accd4](https://github.com/RockefellerArchiveCenter/digital_ingest_webhook/commit/63accd414f2d01d85ff23dbebf2d0a0b9d531582))
+* **deps:** Scheduled dependency updates ([63accd4](https://github.com/RockefellerArchiveCenter/digital_ingest_webhook/commit/63accd414f2d01d85ff23dbebf2d0a0b9d531582))
+* **deps:** Scheduled dependency updates ([389a94d](https://github.com/RockefellerArchiveCenter/digital_ingest_webhook/commit/389a94def3bed23ecc7f39a0003266583b6f8919))
+
 ## [1.0.6](https://github.com/RockefellerArchiveCenter/digital_ingest_webhook/compare/v1.0.5...v1.0.6) (2026-11-02)
 
 
